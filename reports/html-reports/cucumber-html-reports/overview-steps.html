@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+<script src="js/jquery.min.js"></script>
+<script src="js/jquery.tablesorter.min.js"></script>
+<script src="js/Chart.min.js"></script>
+<script src="js/moment.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+
+<link rel="stylesheet" href="css/bootstrap.min.css" type="text/css"/>
+<link rel="stylesheet" href="css/cucumber.css" type="text/css"/>
+<link rel="stylesheet" href="css/font-awesome.min.css"/>
+<link rel="shortcut icon" href="images/favicon.png"/>
+
+<script>
+$(document).ready(function() {
+    // this will tell tablesorter to try looking for the data-value attribute
+    // if present, it'll sort by that instead
+    // otherwise, it'll sort by the text content of the table cell
+    $("#tablesorter").tablesorter({
+        textAttribute: 'data-value',
+        // ignores the first row of the header, the 'scenario', 'steps', since
+        // sorting those doesn't make sense
+        selectorHeaders: '> thead tr:not(.dont-sort) th',
+        // use a stable sort
+        sortStable: true
+    });
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+<title>Cucumber Reports (no 1) - Steps Overview</title>
+
+</head>
+<body>
+
+<nav class="navbar navbar-default navbar-fixed-top" id="navigation">
+  <div class="container-fluid">
+    <div class="collapse navbar-collapse">
+      <p class="navbar-text navbar-left">Cucumber Report</p>
+      <ul class="nav navbar-nav navbar-right">
+        <li role="presentation" ><a href="overview-features.html">Features</a></li>
+        <li role="presentation" ><a href="overview-tags.html">Tags</a></li>
+        <li role="presentation"     class="active" ><a href="overview-steps.html">Steps</a></li>
+        <li role="presentation" ><a href="overview-failures.html">Failures</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div class="container-fluid">
+  <div class="col-md-5 col-md-offset-1">
+
+<table class="table table-bordered" id="build-info">
+  <thead>
+    <tr>
+      <th>Project</th>
+        <th>Number</th>
+      <th>Date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="info">
+      <td>TekArch Cucumber</td>
+        <td>1</td>
+      <td>09 Dec 2025, 14:14</td>
+    </tr>
+  </tbody>
+</table>
+
+  </div>
+  <div class="col-md-3 col-md-offset-2">
+  </div>
+</div>
+
+
+<div id="report-lead" class="container-fluid">
+  <div class="col-md-10 col-md-offset-1">
+    <h2>Steps Statistics</h2>
+      <p>The following graph shows step statistics for this build. Below list is based on results.
+ step does not provide information about result then is not listed below.
+ Additionally @Before and @After are not counted because they are part of the scenarios, not steps.</p>
+  </div>
+</div>
+
+<div class="container-fluid" id="report">
+  <div class="row">
+    <div class="col-md-10 col-md-offset-1">
+      <table id="tablesorter" class="stats-table table-hover">
+
+        <thead>
+          <tr class="header">
+            <th>Implementation</th>
+            <th>Occurrences</th>
+            <th>Average duration</th>
+            <th>Max duration</th>
+            <th>Total durations</th>
+            <th>Ratio</th>
+          </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.check_on_rememberme_checkbox(java.lang.String)</td>
+              <td>3</td>
+              <td class="duration" data-value="102358166">0.102</td>
+              <td class="duration" data-value="102358166">0.107</td>
+              <td class="duration" data-value="307074500">0.307</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.click_on(java.lang.String)</td>
+              <td>2</td>
+              <td class="duration" data-value="2694572950">2.694</td>
+              <td class="duration" data-value="2694572950">5.389</td>
+              <td class="duration" data-value="5389145900">5.389</td>
+              <td class="failed">50.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.click_on_logout(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="999800">0.000</td>
+              <td class="duration" data-value="999800">0.000</td>
+              <td class="duration" data-value="999800">0.000</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.click_on_the_forgot_password(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="436067700">0.436</td>
+              <td class="duration" data-value="436067700">0.436</td>
+              <td class="duration" data-value="436067700">0.436</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.click_on_the_my_profile(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="1148288800">1.148</td>
+              <td class="duration" data-value="1148288800">1.148</td>
+              <td class="duration" data-value="1148288800">1.148</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.click_on_usermenu(java.lang.String)</td>
+              <td>4</td>
+              <td class="duration" data-value="162397350">0.162</td>
+              <td class="duration" data-value="162397350">0.281</td>
+              <td class="duration" data-value="649589400">0.649</td>
+              <td class="failed">75.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.getHomePageUsername(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="2897804600">2.897</td>
+              <td class="duration" data-value="2897804600">2.897</td>
+              <td class="duration" data-value="2897804600">2.897</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.teardown(io.cucumber.java.Scenario)</td>
+              <td>38</td>
+              <td class="duration" data-value="365754494">0.365</td>
+              <td class="duration" data-value="365754494">1.367</td>
+              <td class="duration" data-value="13898670800">13.898</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.userSelectsValueFromSubjectComboWindow(java.lang.String)</td>
+              <td>2</td>
+              <td class="duration" data-value="1143866600">1.143</td>
+              <td class="duration" data-value="1143866600">1.150</td>
+              <td class="duration" data-value="2287733200">2.287</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.userVerifyTabRemoved(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.user_Verifies_Field_Contains(java.lang.String,java.lang.String)</td>
+              <td>4</td>
+              <td class="duration" data-value="45315100">0.045</td>
+              <td class="duration" data-value="45315100">0.062</td>
+              <td class="duration" data-value="181260400">0.181</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.user_accepts_the_alert()</td>
+              <td>1</td>
+              <td class="duration" data-value="20999500">0.020</td>
+              <td class="duration" data-value="20999500">0.020</td>
+              <td class="duration" data-value="20999500">0.020</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.user_click_on(java.lang.String)</td>
+              <td>141</td>
+              <td class="duration" data-value="2239240024">2.239</td>
+              <td class="duration" data-value="2239240024">19.810</td>
+              <td class="duration" data-value="315732843500">5:15.732</td>
+              <td class="failed">91.49%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.user_click_on_checkbox(java.lang.String)</td>
+              <td>3</td>
+              <td class="duration" data-value="85786000">0.085</td>
+              <td class="duration" data-value="85786000">0.101</td>
+              <td class="duration" data-value="257358000">0.257</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.user_click_on_login_button(java.lang.String)</td>
+              <td>6</td>
+              <td class="duration" data-value="257346300">0.257</td>
+              <td class="duration" data-value="257346300">0.986</td>
+              <td class="duration" data-value="1544077800">1.544</td>
+              <td class="failed">66.67%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.user_click_on_photo(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="68926400">0.068</td>
+              <td class="duration" data-value="68926400">0.068</td>
+              <td class="duration" data-value="68926400">0.068</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.user_click_on_verify_button(java.lang.String)</td>
+              <td>3</td>
+              <td class="duration" data-value="8046711400">8.046</td>
+              <td class="duration" data-value="8046711400">24.123</td>
+              <td class="duration" data-value="24140134200">24.140</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.user_crop_the_profile_photo()</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.user_enter_into_textbox(java.lang.String,java.lang.String)</td>
+              <td>40</td>
+              <td class="duration" data-value="335119027">0.335</td>
+              <td class="duration" data-value="335119027">5.066</td>
+              <td class="duration" data-value="13404761100">13.404</td>
+              <td class="failed">90.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.user_enter_the_file_path(java.lang.String,java.lang.String)</td>
+              <td>2</td>
+              <td class="duration" data-value="108394450">0.108</td>
+              <td class="duration" data-value="108394450">0.109</td>
+              <td class="duration" data-value="216788900">0.216</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.user_hover_on(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="204904900">0.204</td>
+              <td class="duration" data-value="204904900">0.204</td>
+              <td class="duration" data-value="204904900">0.204</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.user_is_on(java.lang.String)</td>
+              <td>97</td>
+              <td class="duration" data-value="4502758">0.004</td>
+              <td class="duration" data-value="4502758">0.028</td>
+              <td class="duration" data-value="436767600">0.436</td>
+              <td class="failed">88.66%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.user_launch_the_application()</td>
+              <td>6</td>
+              <td class="duration" data-value="1310713833">1.310</td>
+              <td class="duration" data-value="1310713833">2.292</td>
+              <td class="duration" data-value="7864283000">7.864</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.user_launch_the_application_without_credentials_by_this_url()</td>
+              <td>33</td>
+              <td class="duration" data-value="2542216109">2.542</td>
+              <td class="duration" data-value="2542216109">8.729</td>
+              <td class="duration" data-value="83893131600">1:23.893</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.user_leaves_the_password_fields_empty()</td>
+              <td>1</td>
+              <td class="duration" data-value="74000300">0.074</td>
+              <td class="duration" data-value="74000300">0.074</td>
+              <td class="duration" data-value="74000300">0.074</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.user_menu_verify_dropdown_list(java.lang.String,io.cucumber.datatable.DataTable)</td>
+              <td>1</td>
+              <td class="duration" data-value="216350200">0.216</td>
+              <td class="duration" data-value="216350200">0.216</td>
+              <td class="duration" data-value="216350200">0.216</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.user_select_dropdown_value(java.lang.String,java.lang.String)</td>
+              <td>14</td>
+              <td class="duration" data-value="558624257">0.558</td>
+              <td class="duration" data-value="558624257">2.892</td>
+              <td class="duration" data-value="7820739600">7.820</td>
+              <td class="failed">92.86%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.user_selects_date_in_field(int,java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="157452100">0.157</td>
+              <td class="duration" data-value="157452100">0.157</td>
+              <td class="duration" data-value="157452100">0.157</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.user_selects_name_from(java.lang.String,java.lang.String)</td>
+              <td>2</td>
+              <td class="duration" data-value="89336650">0.089</td>
+              <td class="duration" data-value="89336650">0.178</td>
+              <td class="duration" data-value="178673300">0.178</td>
+              <td class="failed">50.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.user_selects_time(java.lang.String,java.lang.String,java.lang.String)</td>
+              <td>2</td>
+              <td class="duration" data-value="541904400">0.541</td>
+              <td class="duration" data-value="541904400">0.542</td>
+              <td class="duration" data-value="1083808800">1.083</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.user_switch_to_default_content()</td>
+              <td>4</td>
+              <td class="duration" data-value="815674225">0.815</td>
+              <td class="duration" data-value="815674225">2.322</td>
+              <td class="duration" data-value="3262696900">3.262</td>
+              <td class="failed">75.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.user_switch_to_the_frame(java.lang.String)</td>
+              <td>4</td>
+              <td class="duration" data-value="752193650">0.752</td>
+              <td class="duration" data-value="752193650">1.372</td>
+              <td class="duration" data-value="3008774600">3.008</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.user_verify_the_dropdown_value_selected(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.user_verify_the_link_is_clickable_with_expected_name(java.lang.String,java.lang.String)</td>
+              <td>3</td>
+              <td class="duration" data-value="88779766">0.088</td>
+              <td class="duration" data-value="88779766">0.115</td>
+              <td class="duration" data-value="266339300">0.266</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.user_wait_for_seconds(java.lang.Integer)</td>
+              <td>3</td>
+              <td class="duration" data-value="13338967533">13.338</td>
+              <td class="duration" data-value="13338967533">20.013</td>
+              <td class="duration" data-value="40016902600">40.016</td>
+              <td class="failed">66.67%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.verifyProfileUsername(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="115545600">0.115</td>
+              <td class="duration" data-value="115545600">0.115</td>
+              <td class="duration" data-value="115545600">0.115</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.verify_check_on_rememberme(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.verify_dropdown_list(java.lang.String,io.cucumber.datatable.DataTable)</td>
+              <td>2</td>
+              <td class="duration" data-value="231577950">0.231</td>
+              <td class="duration" data-value="231577950">0.307</td>
+              <td class="duration" data-value="463155900">0.463</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.verify_forgot_password_page_displayed(java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="110091000">0.110</td>
+              <td class="duration" data-value="110091000">0.110</td>
+              <td class="duration" data-value="110091000">0.110</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.verify_login_page()</td>
+              <td>1</td>
+              <td class="duration" data-value="8999800">0.008</td>
+              <td class="duration" data-value="8999800">0.008</td>
+              <td class="duration" data-value="8999800">0.008</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.verify_popup(java.lang.String)</td>
+              <td>2</td>
+              <td class="duration" data-value="1075863050">1.075</td>
+              <td class="duration" data-value="1075863050">2.140</td>
+              <td class="duration" data-value="2151726100">2.151</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.verify_textfield_is_empty(java.lang.String)</td>
+              <td>2</td>
+              <td class="duration" data-value="55579350">0.055</td>
+              <td class="duration" data-value="55579350">0.058</td>
+              <td class="duration" data-value="111158700">0.111</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.verify_the_account_name(java.lang.String,java.lang.String)</td>
+              <td>6</td>
+              <td class="duration" data-value="1098413750">1.098</td>
+              <td class="duration" data-value="1098413750">2.719</td>
+              <td class="duration" data-value="6590482500">6.590</td>
+              <td class="failed">66.67%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.verify_the_error_message(java.lang.String,java.lang.String)</td>
+              <td>3</td>
+              <td class="duration" data-value="235771166">0.235</td>
+              <td class="duration" data-value="235771166">0.460</td>
+              <td class="duration" data-value="707313500">0.707</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.verify_the_home_tab_selected(java.lang.String,java.lang.String)</td>
+              <td>7</td>
+              <td class="duration" data-value="1881121442">1.881</td>
+              <td class="duration" data-value="1881121442">4.069</td>
+              <td class="duration" data-value="13167850100">13.167</td>
+              <td class="failed">71.43%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.verify_the_name(java.lang.String,java.lang.String)</td>
+              <td>20</td>
+              <td class="duration" data-value="424649820">0.424</td>
+              <td class="duration" data-value="424649820">2.786</td>
+              <td class="duration" data-value="8492996400">8.492</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.verify_the_uploaded(java.lang.String,java.lang.String)</td>
+              <td>2</td>
+              <td class="duration" data-value="34107050">0.034</td>
+              <td class="duration" data-value="34107050">0.037</td>
+              <td class="duration" data-value="68214100">0.068</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.verify_the_username_from_textbox(java.lang.String,java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="duration" data-value="0">0.000</td>
+              <td class="failed">0.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.salesforce.steps.steps.wait_for_seconds(int)</td>
+              <td>5</td>
+              <td class="duration" data-value="1805067300">1.805</td>
+              <td class="duration" data-value="1805067300">5.009</td>
+              <td class="duration" data-value="9025336500">9.025</td>
+              <td class="failed">60.00%</td>
+            </tr>
+        </tbody>
+
+        <tfoot class="total">
+          <tr>
+            <td>49</td>
+            <td>483</td>
+            <td class="duration">1.184</td>
+            <td class="duration">5:15.732</td>
+            <td class="duration">9:32.080</td>
+            <td>Totals</td>
+          </tr>
+        </tfoot>
+
+      </table>
+    </div>
+  </div>
+</div>
+
+
+<nav class="navbar navbar-default" id="footer">
+  <div class="container-fluid">
+    <p class="navbar-text navbar-right">
+        <small>generate Cucumber HTML reports via:&nbsp;</small>
+        <a class="navbar-link" href="https://github.com/jenkinsci/cucumber-reports-plugin">Jenkins Plugin</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-reporting">Standalone</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-sandwich">Sandwich</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/maven-cucumber-reporting">Maven</a>
+        &nbsp;&nbsp;
+    </p>
+  </div>
+</nav>
+
+</body>
+</html>
